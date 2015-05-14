@@ -1,4 +1,4 @@
-WIP - Tim Patton - Handling Project Structure
+WIP - Tim Patton - Handling Project Structure - DO NOT EDIT
 # ResourceDatabase
 
 An opensource database android application for logging when certain items are signed out by the client. 
